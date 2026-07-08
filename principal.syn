@@ -1,0 +1,4 @@
+importar_c "stdio.h"
+
+exportar funcion saludar(nombre: texto) -> texto:
+    retornar "Hola, " + nombre + "!"

@@ -1,0 +1,7 @@
+{
+  "paquete": "std.demo",
+  "version": "1.0.0",
+  "tipo": "libreria",
+  "entrada": "principal.syn",
+  "dependencias": {}
+}
